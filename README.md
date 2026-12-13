@@ -152,4 +152,4 @@ LinkedIn: www.linkedin.com/in/kleber-vales
 🏆 **Oracle Cloud Infrastructure 2025 – Generative AI Professional**  
 🏆 **Agentic AI Certified Fundations Associate**
 
-🎓 **Bachelor's Degree in Computer Science**  
+🎓 **Bachelor's Degree in Computer
