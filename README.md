@@ -137,4 +137,4 @@
 ### ✉️ Contact
 
 Email: klebervales.dev@gmail.com\
-LinkedIn: www.linkedin.com/in
+LinkedIn: www.linkedin.com
