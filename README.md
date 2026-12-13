@@ -149,4 +149,4 @@ LinkedIn: www.linkedin.com/in/kleber-vales
 🏆 **Microsoft Technology Associate – Software Development Fundamentals**  
 🏆 **Scrum Fundamentals Certified (SFC™)**  
 🏆 **Oracle Cloud Infrastructure 2025 – DevOps Professional**  
-🏆 **Oracle Cloud Infrastructure 2025 – Generative
+🏆 **Oracle Cloud Infrastructure 2025
