@@ -146,4 +146,4 @@ LinkedIn: www.linkedin.com/in/kleber-vales
 | Cloud | DevOps | Generative AI | methodologies | Architectures |
 
 🏆 **Oracle Certified Associate – Java SE 7 Programmer**  
-🏆 **Microsoft Technology Associate
+🏆 **Microsoft Technology
