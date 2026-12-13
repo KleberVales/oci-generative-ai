@@ -151,5 +151,3 @@ LinkedIn: www.linkedin.com/in/kleber-vales
 🏆 **Oracle Cloud Infrastructure 2025 – DevOps Professional**  
 🏆 **Oracle Cloud Infrastructure 2025 – Generative AI Professional**  
 🏆 **Agentic AI Certified Fundations Associate**
-
-🎓 **Bachelor's
