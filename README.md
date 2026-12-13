@@ -145,4 +145,4 @@ LinkedIn: www.linkedin.com/in/kleber-vales
 
 | Cloud | DevOps | Generative AI | methodologies | Architectures |
 
-🏆 **Oracle Certified
+🏆 **Oracle
