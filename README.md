@@ -143,4 +143,4 @@ LinkedIn: www.linkedin.com/in/kleber-vales
 
 **Java & Spring Software Engineer**
 
-| Cloud | DevOps | Generative AI | methodologies | Architectures |
+| Cloud | DevOps | Generative AI | methodologies | 
