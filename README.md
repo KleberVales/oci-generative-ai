@@ -153,4 +153,3 @@ LinkedIn: www.linkedin.com/in/kleber-vales
 🏆 **Agentic AI Certified Fundations Associate**
 
 🎓 **Bachelor's Degree in Computer Science**  
-🎓 **MBA
