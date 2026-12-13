@@ -141,4 +141,4 @@ LinkedIn: www.linkedin.com/in/kleber-vales
 
 ### Kleber Vales
 
-**Java & Spring Software
+**Java & Spring
