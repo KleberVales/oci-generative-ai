@@ -150,4 +150,4 @@ LinkedIn: www.linkedin.com/in/kleber-vales
 🏆 **Scrum Fundamentals Certified (SFC™)**  
 🏆 **Oracle Cloud Infrastructure 2025 – DevOps Professional**  
 🏆 **Oracle Cloud Infrastructure 2025 – Generative AI Professional**  
-🏆 **Agentic AI
+🏆 **Agentic
